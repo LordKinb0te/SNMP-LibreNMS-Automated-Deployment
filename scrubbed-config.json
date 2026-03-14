@@ -1,0 +1,16 @@
+{
+  "SearchBase": "OU=test,OU=Computers,OU=MyBusiness,DC=DOMAIN,DC=local", 
+  "CommunityStringSecretName": "snmp-community-string",
+  "CommunityPermission": 4,
+  "PermittedManagers": [
+    "192.xxx.xxx.xxx"
+  ],
+  "SysContact": "IT Department",
+  "SysLocation": "LOCATION",
+  "DeploymentTimeoutMinutes": 15,
+  "SecretProvider": "File",
+  "SecretPath": ".\\secrets\\snmp-community.enc",
+  "ThrottleLimit": 20,
+  "Comment": "Production config - downloads FoD from Microsoft online"
+}
+
